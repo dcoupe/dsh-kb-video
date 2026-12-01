@@ -54,6 +54,15 @@
     "shot-recipe"
   ],
   "license": "SEE LICENSE IN NOTICE.md",
+  "author": "dcoupe",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcoupe/dsh-kb-video.git"
+  },
+  "homepage": "https://github.com/dcoupe/dsh-kb-video#readme",
+  "bugs": {
+    "url": "https://github.com/dcoupe/dsh-kb-video/issues"
+  },
   "publishConfig": {
     "access": "public"
   },
