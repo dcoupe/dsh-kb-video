@@ -1,0 +1,22 @@
+# 依赖与运行期产物
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# 打包与临时文件
+*.tgz
+*.log
+uploads/
+lemo-out/
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 物料化标记（每个用户本机生成，不入库）
+.lemo-dsh.json
+.lemo-dsh-env.json

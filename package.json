@@ -1,0 +1,65 @@
+{
+  "name": "dsh-kb-video",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness 插件「知识视频」：左侧栏入口里两个页签——lemo-opuscar 的 99 种代码影片风格（油画厚涂、水彩、浮世绘、卫星简报、产品拆解…）和 video-shotcraft 的 124 张镜头配方。封面与预览片全部随包分发、悬停即播；选一个填个主题，指令直接填进系统输入框。画面、配音、配乐、字幕全在代码里生成，不用视频模型。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./cli": "./lib/cli.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "locale",
+    "icon.svg",
+    "client.js",
+    "cordis.patch.yml",
+    "library",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-bundle",
+    "plugin",
+    "skills",
+    "video",
+    "film",
+    "motion-graphics",
+    "creative-coding",
+    "remotion",
+    "lemo-opuscar",
+    "video-shotcraft",
+    "shot-recipe"
+  ],
+  "license": "SEE LICENSE IN NOTICE.md",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "cli": "node lib/cli.js",
+    "check": "node --check lib/index.js && node --check lib/cli.js && node --check lib/library.js && node --check lib/setup.js && node --check lib/skill.js && node --check lib/tools.js && node --check lib/covers.js && node --check client.js",
+    "prepublishOnly": "npm run check"
+  }
+}

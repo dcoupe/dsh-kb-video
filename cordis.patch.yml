@@ -1,0 +1,20 @@
+# dsh-kb-video：「知识视频」（DeepSeek Harness 插件）。
+#
+# 安装即同时注册：
+#   1. 技能 lemo-opuscar —— 99 个影视风格的索引 + 导演/制作方法，驱动库做出成片
+#   2. 工具 lemo_styles / lemo_env —— 列风格、查渲染环境
+#   3. 左侧栏「知识视频」入口 —— 两个页签：99 个风格 / 124 张镜头配方
+#
+# 插件自带空配置，无需账号或密钥。可选配置：
+#
+#   - id: dsh-kb-video
+#     config:
+#       home: D:\lemo\opuscar     # 可选：库与依赖装在哪，默认 ~/lemo-opuscar-dsh
+#
+# 首次使用会把包内的库快照复制到 home，并需要一次依赖安装：
+#   node "<home>/lemo.mjs" setup
+#
+- insert:
+    - id: dsh-kb-video
+      name: dsh-kb-video
+      config: {}

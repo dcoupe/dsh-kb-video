@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "知识视频",
+    "description": "左侧栏「知识视频」入口里有两个页签：**lemo-opuscar**（99 种用代码做片的影片风格）和 **video-shotcraft**（124 张镜头配方 + 150 段动作预览）。封面与预览片全部本地，鼠标悬停即播；挑一个风格或镜头，填个主题点「开始制作/做同款」，会直接开一个新会话并把完整指令发出去。风格与配方都随包分发：Lemo-Opuscar 部分为 MIT（其中 32 条文档 CC BY-NC 4.0），video-shotcraft 部分为 Apache-2.0。首次使用需装依赖（约 350 MB，含无头浏览器与 Python 环境），一支片约 30–60 分钟；Windows 上做片需要 Git for Windows 的 sh。"
+  }
+}

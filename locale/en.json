@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Knowledge video",
+    "description": "A left-sidebar entry named Knowledge video with two tabs: **lemo-opuscar** (99 film styles rendered entirely in code) and **video-shotcraft** (124 shot recipes with 150 motion previews). Covers and previews are local and play on hover; pick a style or shot, type a topic and press Start to open a new session with the full instruction already sent. Both libraries ship with the plugin: the Lemo-Opuscar part is MIT (32 of its documents are CC BY-NC 4.0), the video-shotcraft part is Apache-2.0. First use installs about 350 MB of dependencies (headless browser and a Python environment) and a film takes 30–60 minutes; on Windows, making films needs the sh from Git for Windows."
+  }
+}

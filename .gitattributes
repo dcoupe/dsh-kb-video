@@ -1,0 +1,11 @@
+# 这个仓库里 `library/` 是上游的**逐字节副本**，不能有任何换行/编码转换：
+# 一旦 Git 在 checkout 时把 LF 换成 CRLF，
+#   1. NOTICE.md 里的核对命令会对不上；
+#   2. 以 #!/bin/sh 运行的脚本会报 $'\r': command not found。
+# 所以全局关闭文本转换，原样存储、原样写出。
+* -text
+
+# 少数脚本显式标成 LF，方便别的工具（编辑器、lint）识别
+*.sh text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
